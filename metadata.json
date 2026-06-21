@@ -1,0 +1,6 @@
+{
+  "name": "Gesture Navigator",
+  "description": "Full-screen system navigation using custom swipe gestures: Home, Back, Recents, and customized zones with haptic and visual feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
